@@ -1,0 +1,12 @@
+.env*
+!.env.example
+
+log/*
+public/*
+!public/404.html
+!public/500.html
+db/*.sqlite
+spec/examples.txt
+
+node_modules/
+vendor/
