@@ -59,7 +59,7 @@ OpenShelter/
 
 ### 1. Clone the repository
 ```sh
-git clone [https://github.com/Framanantsoa/OpenShelter](https://github.com/Framanantsoa/OpenShelter)
+git clone https://github.com/Framanantsoa/OpenShelter
 cd OpenShelter/
 ```
 
